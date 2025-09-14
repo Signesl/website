@@ -1,0 +1,113 @@
+/*************** Reset *********************/
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  margin: 2em;
+  font-family: "Playfair Display", serif;
+  color: rgb(84, 80, 71);
+  background-color: rgb(190, 179, 166);
+  flex-direction: column; /*Placering af items i container (body), oven på hinanden*/
+  align-items: center;
+  display: flex;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+  font-family: "Playfair Display", serif;
+  color: rgb(84, 71, 71);
+  font-weight: bold;
+  gap: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  gap: 10px;
+  color: rgb(75, 64, 64);
+}
+
+Header {
+  background-color: rgb(240, 224, 204);
+  color: rgb(240, 224, 204);
+  border-radius: 12px;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+li {
+  list-style-type: none;
+}
+
+p.førstetekst {
+  padding-top: 10px;
+  padding-bottom: 30px;
+  margin-left: 0px;
+}
+
+p {
+  font-family: "Frank Ruhl Libre", serif;
+  margin-left: 10px;
+}
+
+h1 {
+  padding-left: 20px;
+}
+
+h2 {
+  padding: 10px;
+}
+
+h3 {
+  padding: 10px;
+}
+
+.par {
+  dt {
+    font-weight: bold;
+  }
+}
+
+section {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background-color: rgb(240, 224, 204);
+}
+
+.mincomputerknap {
+  display: inline-block;
+  background-color: rgb(190, 179, 166);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 1rem;
+  color: rgb(84, 80, 71);
+  border-radius: 1rem;
+  padding: 15px;
+}
+
+.mincomputerknap:hover {
+  background-color: rgb(220, 191, 157);
+}
+
+footer {
+  font-family: "Frank Ruhl Libre", serif;
+  color: rgb(84, 80, 71);
+  font-weight: bold;
+  padding: 2em;
+}
+
+@media (width>=800px) {
+  Header {
+    padding: 20px;
+  }
+}
